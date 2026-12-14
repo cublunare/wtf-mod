@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "SGS",
+    "SSS"
+  ],
+  "key": {
+    "S": "minecraft:stone",
+    "G": "minecraft:gold_nugget"
+  },
+  "result": {
+    "id": "wtf:legendary_stone",
+    "count": 1
+  }
+}

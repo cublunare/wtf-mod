@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "F",
+    "B"
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "B": "minecraft:bucket"
+  },
+  "result": {
+    "id": "wtf:air_bucket",
+    "count": 1
+  }
+}

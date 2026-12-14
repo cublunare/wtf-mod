@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "wtf",
+	"version": "${version}",
+	"name": "Minecraft: Что здесь происходит?!",
+	"description": "Подозрительные мобы, абсурдные события, бесполезно полезные предметы и секреты.",
+	"authors": ["ChtoZdes"],
+	"license": "MIT",
+	"icon": "assets/wtf/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["ru.chtozdes.wtf.WtfMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

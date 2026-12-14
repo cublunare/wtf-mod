@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " Y ",
+    "SFS"
+  ],
+  "key": {
+    "Y": "minecraft:yellow_dye",
+    "S": "minecraft:slime_ball",
+    "F": "minecraft:feather"
+  },
+  "result": {
+    "id": "wtf:rubber_chicken",
+    "count": 1
+  }
+}

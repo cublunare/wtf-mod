@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LGL",
+    "LPL"
+  ],
+  "key": {
+    "L": "#minecraft:leaves",
+    "G": "minecraft:green_dye",
+    "P": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "wtf:pocket_creeper",
+    "count": 1
+  }
+}

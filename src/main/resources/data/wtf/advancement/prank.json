@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "id": "wtf:whoopee_cushion",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.wtf.prank.title"
+    },
+    "description": {
+      "translate": "advancements.wtf.prank.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "wtf:root"
+}

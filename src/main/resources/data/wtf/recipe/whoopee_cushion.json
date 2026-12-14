@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "WWW",
+    "WFW",
+    "WWW"
+  ],
+  "key": {
+    "W": "#minecraft:wool",
+    "F": "minecraft:rotten_flesh"
+  },
+  "result": {
+    "id": "wtf:whoopee_cushion",
+    "count": 1
+  }
+}
